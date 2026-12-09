@@ -43,6 +43,18 @@ int main(void)
                 return (1);
             printf("Result: %g\n", a * b);
         }
+        else if (choice == 4)
+        {
+            printf("Enter two numbers: ");
+            if (scanf("%lf %lf", &a, &b) != 2)
+                return (1);
+
+            if (b == 0)
+                printf("Cannot divide by zero\n");
+            else
+                printf("Result: %g\n", a / b);
+        }
+        
     } while (choice != 0);
 
     return (0);
