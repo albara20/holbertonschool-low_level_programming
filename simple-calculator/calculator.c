@@ -46,9 +46,13 @@ if (scanf("%lf", &b) != 1)
         }
         else if (choice == 3)
         {
-            printf("Enter two numbers: ");
-            if (scanf("%lf %lf", &a, &b) != 2)
-                return (1);
+           printf("A: ");
+if (scanf("%lf", &a) != 1)
+    return (1);
+
+printf("B: ");
+if (scanf("%lf", &b) != 1)
+    return (1);
             printf("Result: %g\n", a * b);
         }
         else if (choice == 4)
