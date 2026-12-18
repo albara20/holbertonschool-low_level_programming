@@ -8,7 +8,7 @@
  *
  * Return: The exact square root, or -1 if none exists.
  */
-static int find_root(int n, int low, int high)
+int find_root(int n, int low, int high)
 {
 	int mid;
 	int quotient;
